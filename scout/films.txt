@@ -4,6 +4,7 @@ anora | Anora (2024) | rated 5.0
 blue-heron | Blue Heron (2025) | rated 5.0
 chernobyl | Chernobyl (2019) | rated 5.0
 coco-2017 | Coco (2017) | rated 5.0
+coward-2026 | Coward (2026) | rated 5.0
 coyote-vs-acme | Coyote vs. Acme (2026) | rated 5.0
 dead-poets-society | Dead Poets Society (1989) | rated 5.0
 django-unchained | Django Unchained (2012) | rated 5.0
@@ -169,6 +170,7 @@ manchester-by-the-sea | Manchester by the Sea (2016) | rated 4.0
 masters-of-the-universe-2026 | Masters of the Universe (2026) | rated 4.0
 mean-girls | Mean Girls (2004) | rated 4.0
 memento | Memento (2000) | rated 4.0
+minotaur-2026 | Minotaur (2026) | rated 4.0
 miracle-on-34th-street | Miracle on 34th Street (1947) | rated 4.0
 monkey-man | Monkey Man (2024) | rated 4.0
 moonlight-2016 | Moonlight (2016) | rated 4.0
@@ -236,6 +238,7 @@ when-harry-met-sally | When Harry Met Sally... (1989) | rated 4.0
 wicked-for-good | Wicked: For Good (2025) | rated 4.0
 wildwood-2026 | Wildwood (2026) | rated 4.0
 zootopia-2 | Zootopia 2 (2025) | rated 4.0
+lisa-frankenstein | Lisa Frankenstein (2024) | watchlist
 full-metal-jacket | Full Metal Jacket (1987) | watchlist
 catch-22 | Catch-22 (1970) | watchlist
 the-curse-2023 | The Curse (2023) | watchlist
@@ -324,7 +327,6 @@ quo-vadis-aida | Quo Vadis, Aida? (2020) | watchlist
 la-bola-negra | La Bola Negra (2026) | watchlist
 doctor-zhivago | Doctor Zhivago (1965) | watchlist
 josephine-2026 | Josephine (2026) | watchlist
-minotaur-2026 | Minotaur (2026) | watchlist
 michael-clayton | Michael Clayton (2007) | watchlist
 topsy-turvy | Topsy-Turvy (1999) | watchlist
 the-souvenir-part-ii | The Souvenir: Part II (2021) | watchlist
