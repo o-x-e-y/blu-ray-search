@@ -1,5 +1,6 @@
 adolescence-2025 | Adolescence (2025) | rated 5.0
 aftersun | Aftersun (2022) | rated 5.0
+amelie | Amélie (2001) | rated 5.0
 anora | Anora (2024) | rated 5.0
 blue-heron | Blue Heron (2025) | rated 5.0
 chernobyl | Chernobyl (2019) | rated 5.0
@@ -65,6 +66,7 @@ i-swear | I Swear (2025) | rated 4.5
 inside-out-2015 | Inside Out (2015) | rated 4.5
 kokuho | Kokuho (2025) | rated 4.5
 la-la-land | La La Land (2016) | rated 4.5
+let-the-right-one-in | Let the Right One In (2008) | rated 4.5
 little-miss-sunshine | Little Miss Sunshine (2006) | rated 4.5
 little-women-2019 | Little Women (2019) | rated 4.5
 loveless-2017 | Loveless (2017) | rated 4.5
@@ -232,12 +234,14 @@ the-ties-that-bind-us | The Ties That Bind Us (2024) | rated 4.0
 the-witch-2015 | The Witch (2015) | rated 4.0
 the-wolf-of-wall-street | The Wolf of Wall Street (2013) | rated 4.0
 truly-naked | Truly Naked (2026) | rated 4.0
+tummy-tom-3-look-whos-visiting-tummy-tom | Tummy Tom 3: Look Who's Visiting Tummy Tom! (2026) | rated 4.0
 tuner | Tuner (2025) | rated 4.0
 warfare | Warfare (2025) | rated 4.0
 when-harry-met-sally | When Harry Met Sally... (1989) | rated 4.0
 wicked-for-good | Wicked: For Good (2025) | rated 4.0
 wildwood-2026 | Wildwood (2026) | rated 4.0
 zootopia-2 | Zootopia 2 (2025) | rated 4.0
+mouse-2026 | Mouse (2026) | watchlist
 lisa-frankenstein | Lisa Frankenstein (2024) | watchlist
 full-metal-jacket | Full Metal Jacket (1987) | watchlist
 catch-22 | Catch-22 (1970) | watchlist
@@ -265,7 +269,6 @@ castle-in-the-sky | Castle in the Sky (1986) | watchlist
 porco-rosso | Porco Rosso (1992) | watchlist
 ponyo | Ponyo (2008) | watchlist
 the-boy-and-the-heron | The Boy and the Heron (2023) | watchlist
-dune-part-three | Dune: Part Three (2026) | watchlist
 incendies | Incendies (2010) | watchlist
 sicario-2015 | Sicario (2015) | watchlist
 blade-runner-2049 | Blade Runner 2049 (2017) | watchlist
@@ -423,7 +426,6 @@ riff-raff | Riff-Raff (1991) | watchlist
 gone-girl | Gone Girl (2014) | watchlist
 pleasantville | Pleasantville (1998) | watchlist
 hannah-and-her-sisters | Hannah and Her Sisters (1986) | watchlist
-the-holiday | The Holiday (2006) | watchlist
 billy-elliot | Billy Elliot (2000) | watchlist
 welcome-to-the-dollhouse | Welcome to the Dollhouse (1995) | watchlist
 i-tonya | I, Tonya (2017) | watchlist
@@ -445,7 +447,6 @@ addams-family-values | Addams Family Values (1993) | watchlist
 wuthering-heights-2026 | Wuthering Heights (2026) | watchlist
 double-indemnity | Double Indemnity (1944) | watchlist
 night-at-the-museum | Night at the Museum (2006) | watchlist
-amelie | Amélie (2001) | watchlist
 the-lovers-on-the-bridge | The Lovers on the Bridge (1991) | watchlist
 lesbian-space-princess | Lesbian Space Princess (2025) | watchlist
 first-cow | First Cow (2019) | watchlist
